@@ -7,7 +7,7 @@
 %global srcname obs-aitum-multistream
 
 Name:           obs-studio-plugin-aitum-multistream
-Version:        1.0.9
+Version:        1.0.10
 Release:        1%{?dist}
 Summary:        OBS Studio plugin to stream to multiple services
 
@@ -72,6 +72,9 @@ sed -i '89 s/^/#/' cmake/common/helpers_common.cmake
 
 
 %changelog
+* Thu Nov 26 2026 Tarulia <mihawk.90+git@googlemail.com> - 1.0.10-1
+- new version
+
 * Tue Oct 20 2026 Tarulia <mihawk.90+git@googlemail.com> - 1.0.9-1
 - new version
 - require Qt6GuiPrivate libs
