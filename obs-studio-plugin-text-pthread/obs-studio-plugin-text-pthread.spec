@@ -7,8 +7,8 @@
 %global srcname obs-text-pthread
 
 Name:           obs-studio-plugin-text-pthread
-Version:        2.1.0
-Release:        3%{?dist}
+Version:        3.0.0
+Release:        1%{?dist}
 Summary:        OBS plugin for Pango-based text source
 
 License:        GPL-2.0-or-later
@@ -46,12 +46,15 @@ This plugin provides a text source for OBS Studio. The text is layed out and ren
 
 %files
 %doc README.md
-%license LICENSE
+%license %{_datadir}/doc/text-pthread/LICENSE
 %{_libdir}/obs-plugins/*
 %{_datadir}/obs/obs-plugins/*
 
 
 %changelog
+* Sat Dec 05 2026 Tarulia <mihawk.90+git@googlemail.com> - 3.0.0-1
+- new version
+
 * Sun Jul 05 2026 Tarulia <mihawk.90+git@googlemail.com> - 2.1.0-3
 - rebuilt
 
