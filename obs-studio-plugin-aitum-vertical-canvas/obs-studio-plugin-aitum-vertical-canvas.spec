@@ -7,7 +7,7 @@
 %global srcname obs-vertical-canvas
 
 Name:           obs-studio-plugin-aitum-vertical-canvas
-Version:        1.6.7
+Version:        1.6.9
 Release:        1%{?dist}
 Summary:        OBS Studio plugin to render a secondary vertical canvas
 
@@ -23,6 +23,7 @@ BuildRequires:  pkgconfig(libobs) >= 32.0.0
 BuildRequires:  qt6-qtbase-private-devel
 BuildRequires:  libcurl-devel
 
+# plugin uses new directory structure as of 1.6.9
 Requires:       obs-studio%{?_isa}
 Enhances:       obs-studio%{?_isa}
 
@@ -58,11 +59,18 @@ sed -i '31 a find_package(Qt6GuiPrivate REQUIRED)' CMakeLists.txt
 %files
 %doc README.md
 %license LICENSE
+# Legacy location
 %{_libdir}/obs-plugins/*
 %{_datadir}/obs/obs-plugins/*
+# Modern location OBS33+
+%{_libdir}/obs-modules/plugins/*
+%{_datadir}/obs/obs-modules/plugins/*
 
 
 %changelog
+* Tue Dec 08 2026 Tarulia <mihawk.90+git@googlemail.com> - 1.6.9-1
+- new version
+
 * Sat Nov 07 2026 Tarulia <mihawk.90+git@googlemail.com> - 1.6.7-1
 - new version
 
