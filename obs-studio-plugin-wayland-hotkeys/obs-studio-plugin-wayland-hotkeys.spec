@@ -8,7 +8,7 @@
 
 Name:           obs-studio-plugin-wayland-hotkeys
 Version:        1.1.0
-Release:        4%{?dist}
+Release:        5%{?dist}
 Summary:        OBS Studio plugin for Wayland shortcuts
 
 License:        GPL-2.0-or-later
@@ -53,6 +53,9 @@ An OBS Studio plugin to integrate OBS hotkeys with the wayland global shortcuts 
 
 
 %changelog
+* Mon Dec 21 2026 Tarulia <mihawk.90+git@googlemail.com> - 1.1.0-5
+- rebuilt
+
 * Tue Oct 20 2026 Tarulia <mihawk.90+git@googlemail.com> - 1.1.0-4
 - rebuilt
 
